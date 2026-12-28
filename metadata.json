@@ -1,0 +1,6 @@
+{
+  "name": "NubeTV — OneDrive para Android TV",
+  "description": "Visor de archivos y contenido multimedia de OneDrive optimizado para Android TV con navegación por control remoto, inicio de sesión por código QR y reproducción en pantalla completa.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

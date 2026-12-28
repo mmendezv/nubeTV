@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="NubeTV">
+  <rect width="512" height="512" rx="96" fill="#060A12"/>
+  <rect x="28" y="28" width="456" height="456" rx="76" fill="#0B1220" stroke="#1E293B" stroke-width="6"/>
+  <path d="M172 326h174c36 0 66-28 66-63 0-31-23-57-53-62-10-42-48-73-93-73-50 0-91 37-96 86-31 7-54 34-54 66 0 26 24 46 56 46z" fill="#38BDF8"/>
+  <path d="M236 226l56 34-56 34v-68z" fill="#060A12"/>
+</svg>
